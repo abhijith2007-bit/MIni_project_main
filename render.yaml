@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: cgpa-calculator
+    env: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_ENV
+        value: production

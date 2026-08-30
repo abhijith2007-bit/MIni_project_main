@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Login</title>
+    <link rel="stylesheet" href="../css/login.css">
+    <link rel="stylesheet" href="../css/common.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="main">
+                <ul>CGPA Calculator</ul>
+            </div>
+
+
+            <ul>
+                <li><a href="home.html"><span class="material-icons">home</span> Home</a></li>
+                <li>
+                    <a href="#"><span class="material-icons">people</span> Students</a>
+                    <ul class="dropdown">
+                        <li><a href="login.html"><span class="material-icons">login</span> Student Login</a></li>
+                        <li><a href="registration.html"><span class="material-icons">person_add</span> Student Registration</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <a href="CALCULATE.HTML"><span class="material-icons">library_books</span> CALCULATE</a>
+                </li>
+
+                <li>
+                    <a href="#"><span class="material-icons">info</span> About Us</a>
+                    <ul class="dropdown">
+                        <li><a href="#"><span class="material-icons">school</span> About College</a></li>
+                        <li><a href="#"><span class="material-icons">business</span> About Departments</a></li>
+
+                    </ul>
+                </li>
+                <li>
+                    <a href="#"><span class="material-icons">more_horiz</span> More</a>
+                    <ul class="dropdown">
+                        <li><a href="socialedge.site"><span class="material-icons">code</span> Developer</a></li>
+                        <li><a href="#"><span class="material-icons">gavel</span> Terms & Conditions</a></li>
+                        <li><a href="#"><span class="material-icons">lock</span> Privacy Policy</a></li>
+
+                    </ul>
+                </li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <div class="registration-form">
+            <h2><span class="material-icons">person_add</span> Login Now</h2>
+            <form id="loginForm" method="POST">
+                <label for="collegeId">Name:</label>
+                <div class="input-container">
+                    <span class="material-icons">security</span>
+                    <input type="text" id="collegeId" name="collegeId" required>
+                </div>
+
+                <label for="password">Password:</label>
+                <div class="input-container">
+                    <span class="material-icons">lock</span>
+                    <input type="password" id="password" name="password" required>
+                </div>
+
+                <button type="submit"><span class="material-icons">send</span> Login Now</button>
+                <div id="errorMessages"></div>
+            </form>
+            <div class="login-now">
+                <p>Don't have an account?<a href="registration.html"> Register Now</a></p>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <p> 2026 CGPA Calculator</p>
+    </footer>
+    <script src="../javascript/database.js"></script>
+    <script src="../javascript/scripts.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,155 @@
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  font-family: "DM Sans", Arial, sans-serif;
+  background: linear-gradient(135deg, #f3f6fb 0%, #e7eff7 52%, #fce8df 100%);
+  color: #1a1a1a;
+}
+
+header {
+  position: relative;
+  background: #17324d;
+  color: #ffffff;
+  padding: 1rem;
+  text-align: center;
+  border-bottom: 4px solid #f08a72;
+  box-shadow: 0 2px 8px rgba(23, 50, 77, 0.25);
+}
+
+div.main,
+div.REG {
+  font-family: "Space Grotesk", Arial, sans-serif;
+  font-size: 24px;
+  font-weight: bold;
+  display: flex;
+  justify-content: flex-start;
+}
+
+nav {
+  position: relative;
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  position: relative;
+}
+
+nav ul li {
+  display: inline-block;
+  margin: 0 10px;
+  position: relative;
+  transition: transform 0.3s ease;
+}
+
+nav ul li:hover {
+  transform: translateY(-5px);
+}
+
+nav ul li a {
+  display: flex;
+  align-items: center;
+  color: #ffffff;
+  text-decoration: none;
+  padding: 10px 15px;
+  border: 1px solid transparent;
+  transition: all 0.3s ease;
+}
+
+nav ul li a .material-icons {
+  margin-right: 8px;
+  font-size: 20px;
+}
+
+nav ul li a:hover {
+  border: 1px solid #ccc;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+nav ul li .dropdown {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: #ffffff;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+  z-index: 1000;
+}
+
+nav ul li:hover .dropdown {
+  display: block;
+}
+
+nav ul li .dropdown li {
+  display: block;
+  margin: 0;
+}
+
+nav ul li .dropdown li a {
+  justify-content: flex-start;
+  color: #17324d;
+  white-space: nowrap;
+}
+
+nav ul li .dropdown li a:hover {
+  background: #f4f4f4;
+}
+
+main {
+  flex: 1;
+}
+
+footer {
+  margin-top: auto;
+  background: #f08a72;
+  color: #17324d;
+  padding: 1rem;
+  text-align: center;
+}
+
+footer p {
+  margin: 0;
+}
+
+.logout-button {
+  position: absolute;
+  top: 16px;
+  right: 20px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 9px 12px;
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  border-radius: 6px;
+  background: transparent;
+  color: #ffffff;
+  font: inherit;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.logout-button:hover {
+  background: rgba(255, 255, 255, 0.14);
+  transform: translateY(-2px);
+}
+
+.logout-button .material-icons {
+  font-size: 18px;
+}
+
+@media (max-width: 600px) {
+  nav ul li {
+    display: block;
+    margin: 10px 0;
+  }
+
+  .logout-button {
+    position: static;
+    margin-top: 12px;
+  }
+}
